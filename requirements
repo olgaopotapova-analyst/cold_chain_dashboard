@@ -1,0 +1,6 @@
+dash
+pandas
+duckdb
+openpyxl
+xlsxwriter
+gunicorn
